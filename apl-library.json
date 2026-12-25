@@ -1,0 +1,20 @@
+{
+  "name": "alibabacloud_green20220302",
+  "package": "alibabacloud-green20220302",
+  "version": "1.0.0",
+  "title": "مكتبة alibabacloud_green20220302 للغة APL",
+  "description": "مكتبة alibabacloud_green20220302 للغة APL. كلمات عربية للغة APL تلف حزمة alibabacloud_green20220302.",
+  "entry": "alibabacloud_green20220302_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "alibabacloud-green20220302"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "alibabacloud_green20220302"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-alibabacloud_green20220302"
+}
