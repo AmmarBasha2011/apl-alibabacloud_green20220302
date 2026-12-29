@@ -1,3 +1,5 @@
+Last updated: 2026-12-25
+
 # مكتبة alibabacloud_green20220302 للغة APL
 
 مكتبة alibabacloud_green20220302 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `alibabacloud_green20220302`.
